@@ -1,3 +1,4 @@
+
 <div align="center">
   
   # 🍽️ QResto
@@ -36,19 +37,29 @@ QResto is a dynamic, mobile-first web application designed to digitalize the din
    ```bash
    git clone [https://github.com/HizkiaGopas/qresto.git](https://github.com/HizkiaGopas/qresto.git)
    cd qresto
-Setup Laravel Environment:
 
-Bash
+```
+
+2. **Setup Laravel Environment:**
+```bash
 composer install
 cp .env.example .env
 php artisan key:generate
-Database Migration & Seeding:
 
-Bash
+```
+
+
+3. **Database Migration & Seeding:**
+```bash
 php artisan migrate
 php artisan db:seed --class=MenuSeeder
-Generate Table QR Codes (Python):
 
-Bash
+```
+
+
+4. **Generate Table QR Codes (Python):**
+```bash
 pip install qrcode pillow
 python generate_qr.py
+
+```
